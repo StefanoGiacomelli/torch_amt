@@ -7,7 +7,7 @@ name = "torch-amt"
 version = "0.2.0"
 description = "PyTorch implementation of auditory models from the MATLAB Auditory Modeling Toolbox"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.11"
 license = {text = "GPL-3.0-or-later"}
 authors = [{name = "Stefano Giacomelli", email = "stefano.giacomelli@graduate.univaq.it"}]
 keywords = ["auditory models", "pytorch", "neuroscience", "psychoacoustics", "hearing", "deep learning", "computational neuroscience", "AMT"]
@@ -16,7 +16,7 @@ classifiers = [
     "Intended Audience :: Science/Research",
     "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.11",
     "Topic :: Scientific/Engineering",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
     "Topic :: Scientific/Engineering :: Medical Science Apps.",

@@ -24,8 +24,8 @@ from typing import Dict, Tuple, List, Any, Union
 
 # Devices to profile (comment out unavailable devices)
 DEVICES = [
-    'cpu',
-    # 'cuda:0',  # Uncomment if CUDA available
+    # 'cpu',
+    'cuda:0',  # Uncomment if CUDA available
     # 'mps:0',   # Uncomment if Apple Silicon MPS available
 ]
 
